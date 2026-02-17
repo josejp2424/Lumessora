@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Lumessora
+Exec=/usr/local/bin/brightness-control-start
+Icon=/usr/local/brightness-control/Lumessora.svg
+X-GNOME-Autostart-enabled=true

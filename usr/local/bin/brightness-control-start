@@ -1,0 +1,11 @@
+#!/bin/bash
+# Lumessora - Brightness Control Startup Script
+# Wait for X to be available
+sleep 2
+
+# Detect primary monitor
+DISPLAY_OUTPUT=$(xrandr --query 2>/dev/null | grep " connected" | grep -v "disconnected" | head -n1 | awk '{print $1}')
+
+if [ -n "$DISPLAY_OUTPUT" ]; then
+    xrandr --output "$DISPLAY_OUTPUT" --brightness 0.98 2>/dev/null
+fi

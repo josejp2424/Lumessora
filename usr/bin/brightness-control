@@ -1,0 +1,4 @@
+#!/bin/sh
+# Autor: josejp2424
+GKSU="/usr/local/brightness-control/gksu"
+$GKSU /usr/local/brightness-control/Lumessora.py "@"
